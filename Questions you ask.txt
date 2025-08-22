@@ -1,0 +1,11 @@
+"question": [
+        "What is your name?",
+        "How can I reset my password?",
+        "What is the contact email?",
+        "How do I create an account?",
+        "Where can I find the pricing?",
+        "How do I delete my account?",
+        "What services do you provide?",
+        "Can I speak to human support?",
+        "What payment methods do you accept?",
+        "How do I update my profile?"
